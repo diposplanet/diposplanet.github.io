@@ -1,0 +1,23 @@
+{
+  "name": "Dipo's Planet",
+  "url": "https://diposplanet.github.io",
+  "description": "Photography, film and live production by Dipo, based out of Ottawa. Event films, portraits, love stories, brand work and church livestreams.",
+  "tagline": [
+    "Crafted with intention.",
+    "Shot with purpose."
+  ],
+  "disciplines": "Photography · Videography · Live production · and much more",
+  "city": "Ottawa, Canada",
+  "email": "oladimejii.akinola@gmail.com",
+  "phone": "437-955-2369",
+  "phoneHref": "+14379552369",
+  "instagram": "diposplanet",
+  "status": "Available for inquiries",
+  "draft": false,
+  "showreel": {
+    "loop": "/assets/media/showreel/showreel.mp4",
+    "poster": "/assets/media/showreel/showreel-dipos-planet-poster.jpg",
+    "vimeo": null,
+    "length": "0:30"
+  }
+}

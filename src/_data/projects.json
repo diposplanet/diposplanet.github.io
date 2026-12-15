@@ -1,0 +1,1189 @@
+[
+  {
+    "slug": "dear-esther",
+    "title": "Dear Esther",
+    "year": 2026,
+    "section": "love",
+    "scope": [
+      "film"
+    ],
+    "client": "David & Esther",
+    "credit": null,
+    "film": true,
+    "tone": [
+      "#5e2a6b",
+      "#1c1022"
+    ],
+    "summary": "A video letter from David to his bride, Esther, played for her on the morning of their wedding as she got ready with her bridesmaids. Old letters, keepsakes and the story of how they got here, told by him a few minutes before the aisle.",
+    "vimeo": null,
+    "loop": "/assets/media/dear-esther/loop.mp4",
+    "cover": "/assets/media/dear-esther/dear-esther-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/dear-esther/dear-esther-dipos-planet-01.jpg",
+        "alt": "David laughing as he holds up a vintage toy car, a gift from Esther",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/dear-esther/dear-esther-dipos-planet-02.jpg",
+        "alt": "Keepsakes on a table: books, the toy car and printed photos of the couple",
+        "wide": true
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/dear-esther/film.mp4",
+    "videoPoster": "/assets/media/dear-esther/dear-esther-dipos-planet-cover.jpg"
+  },
+  {
+    "slug": "ninas-announcement",
+    "title": "Nina & Ebenezer: The Announcement",
+    "year": 2026,
+    "section": "love",
+    "scope": [
+      "film"
+    ],
+    "client": "7Studios",
+    "credit": "With 7Studios and Olu Vision Media",
+    "film": true,
+    "tone": [
+      "#7b6a5c",
+      "#231d18"
+    ],
+    "summary": "A wedding announcement film for Nina and Ebenezer, made with 7Studios and Olu Vision Media: a love story told over a rotary phone on a styled set.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-01.jpg",
+        "alt": "The full styled set: Ebenezer at the record player, Nina on the phone"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-02.jpg",
+        "alt": "Nina and Ebenezer laughing together on the couch"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-03.jpg",
+        "alt": "The two of them looking at a framed photo"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-04.jpg",
+        "alt": "Nina and Ebenezer in matching red and white jerseys in the studio"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-05.jpg",
+        "alt": "Side by side in the studio, all smiles"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-06.jpg",
+        "alt": "Ebenezer by the jersey rack"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-07.jpg",
+        "alt": "Nina in her jersey on the studio armchair"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-08.jpg",
+        "alt": "The wide shot of the set as they sit together"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-09.jpg",
+        "alt": "Nina in the studio, mid-story"
+      },
+      {
+        "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-10.jpg",
+        "alt": "Ebenezer laughing in the studio armchair"
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/ninas-announcement/film.mp4",
+    "youtube": null
+  },
+  {
+    "slug": "minto-apartments",
+    "title": "Minto: Lifestyle Campaign",
+    "year": 2025,
+    "section": "brands",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#4f5a5e",
+      "#151a1c"
+    ],
+    "summary": "Lifestyle stills from a Minto apartments ad shoot: residents and their dogs at home, in the kitchen and around the courtyard.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/minto-apartments/minto-apartments-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-01.jpg",
+        "alt": "A smiling resident crouched beside his golden retriever in the courtyard",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-02.jpg",
+        "alt": "A resident on a sofa with two small dogs in a bright living room",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-03.jpg",
+        "alt": "A woman laughing in a modern kitchen",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-05.jpg",
+        "alt": "A woman sitting on a ledge with her dog on a yellow leash"
+      },
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-06.jpg",
+        "alt": "A woman on a sofa petting her Australian shepherd"
+      },
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-07.jpg",
+        "alt": "A woman hugging her dog outside the building"
+      },
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-08.jpg",
+        "alt": "A golden retriever trotting across a sunlit apartment floor",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-09.jpg",
+        "alt": "A resident walking through the courtyard"
+      }
+    ],
+    "links": [],
+    "video": null
+  },
+  {
+    "slug": "fit-fest-25",
+    "title": "Fit Fest ’25",
+    "year": 2025,
+    "section": "brands",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#76694f",
+      "#211d14"
+    ],
+    "summary": "An outdoor fitness festival: group workouts, coaches and a community sweating it out together on the field.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-01.jpg",
+        "alt": "Fit Fest ’25, photo 1"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-02.jpg",
+        "alt": "Fit Fest ’25, photo 2"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-03.jpg",
+        "alt": "Fit Fest ’25, photo 3"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-04.jpg",
+        "alt": "Fit Fest ’25, photo 4"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-05.jpg",
+        "alt": "Fit Fest ’25, photo 5"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-06.jpg",
+        "alt": "Fit Fest ’25, photo 6"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-07.jpg",
+        "alt": "Fit Fest ’25, photo 7"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-08.jpg",
+        "alt": "Fit Fest ’25, photo 8"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-09.jpg",
+        "alt": "Fit Fest ’25, photo 9"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-10.jpg",
+        "alt": "Fit Fest ’25, photo 10"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-11.jpg",
+        "alt": "Fit Fest ’25, photo 11"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-12.jpg",
+        "alt": "Fit Fest ’25, photo 12"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-13.jpg",
+        "alt": "Fit Fest ’25, photo 13"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-14.jpg",
+        "alt": "Fit Fest ’25, photo 14"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-15.jpg",
+        "alt": "Fit Fest ’25, photo 15"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-16.jpg",
+        "alt": "Fit Fest ’25, photo 16"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-17.jpg",
+        "alt": "Fit Fest ’25, photo 17"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-18.jpg",
+        "alt": "Fit Fest ’25, photo 18"
+      },
+      {
+        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-19.jpg",
+        "alt": "Fit Fest ’25, photo 19"
+      }
+    ],
+    "links": [],
+    "video": null
+  },
+  {
+    "slug": "afro-colors",
+    "title": "Afro Colors",
+    "year": 2026,
+    "section": "brands",
+    "scope": [
+      "photo",
+      "film"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#8b5e3c",
+      "#24170e"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": null,
+    "cover": null,
+    "gallery": [],
+    "links": [],
+    "video": null,
+    "hidden": true
+  },
+  {
+    "slug": "the-25th-one-year",
+    "title": "The 25th: One Year",
+    "year": 2025,
+    "section": "brands",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#5d5348",
+      "#1b1714"
+    ],
+    "summary": "One year of The 25th Hour Endurance Club, celebrated at a private event at Drip House: new hoodies, coffee and the whole crew together.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-00.jpg",
+        "alt": "The back of a blue Endurance Club hoodie"
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-01.jpg",
+        "alt": "The Drip House sign above the café door",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-02.jpg",
+        "alt": "A hand-written “Closed for private event” sign in the window",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-03.jpg",
+        "alt": "A latte with heart art handed across the counter",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-04.jpg",
+        "alt": "Members in club hoodies filling the café",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-05.jpg",
+        "alt": "Three members in matching blue hoodies by the window",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-06.jpg",
+        "alt": "Two members laughing together in front of a charcoal artwork"
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-07.jpg",
+        "alt": "Two members throwing up peace signs"
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-08.jpg",
+        "alt": "A host in a club hoodie addressing the packed room",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-09.jpg",
+        "alt": "A member raising his hand to the room"
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-10.jpg",
+        "alt": "The whole crew posing outside the brick building",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-11.jpg",
+        "alt": "A group of friends posing with drinks at the bar",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-12.jpg",
+        "alt": "Two members sharing a hug"
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-13.jpg",
+        "alt": "A member pulling up the hood of his new hoodie and pointing at it",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-14.jpg",
+        "alt": "Two members laughing in matching hoodies"
+      }
+    ],
+    "links": [],
+    "video": null
+  },
+  {
+    "slug": "campus-rush",
+    "title": "Campus Rush",
+    "year": 2026,
+    "section": "brands",
+    "scope": [
+      "film",
+      "production"
+    ],
+    "client": "Campus Rush",
+    "credit": "With Campus Rush",
+    "film": true,
+    "tone": [
+      "#4a4f55",
+      "#131518"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": null,
+    "cover": null,
+    "gallery": [],
+    "links": [],
+    "video": null,
+    "hidden": true
+  },
+  {
+    "slug": "jesus-revealed-26",
+    "title": "Jesus Revealed ’26",
+    "year": 2026,
+    "section": "faith",
+    "scope": [
+      "film",
+      "photo",
+      "production"
+    ],
+    "client": null,
+    "credit": null,
+    "film": true,
+    "tone": [
+      "#5b4a3a",
+      "#17120d"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": null,
+    "cover": null,
+    "gallery": [],
+    "links": [],
+    "video": null,
+    "hidden": true
+  },
+  {
+    "slug": "eden",
+    "title": "Eden",
+    "year": 2026,
+    "section": "faith",
+    "scope": [
+      "film"
+    ],
+    "client": null,
+    "credit": null,
+    "film": true,
+    "tone": [
+      "#5d6a4f",
+      "#161b12"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": "/assets/media/eden/loop.mp4",
+    "cover": "/assets/media/eden/eden-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/eden/eden-dipos-planet-02.jpg",
+        "alt": "Guests gathered around a live painting while a singer performs",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/eden/eden-dipos-planet-05.jpg",
+        "alt": "A guest in a gold gown on a staircase"
+      },
+      {
+        "src": "/assets/media/eden/eden-dipos-planet-04.jpg",
+        "alt": "A gold chandelier seen from below"
+      },
+      {
+        "src": "/assets/media/eden/eden-dipos-planet-06.jpg",
+        "alt": "A dancer on a checkered floor under blue light",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/eden/eden-dipos-planet-03.jpg",
+        "alt": "Three men in suits looking at a phone together"
+      },
+      {
+        "src": "/assets/media/eden/eden-dipos-planet-01.jpg",
+        "alt": "The Eden welcome sign in the hotel lobby"
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/eden/film.mp4"
+  },
+  {
+    "slug": "gospel-skate-26",
+    "title": "Gospel Skate ’26",
+    "year": 2026,
+    "section": "faith",
+    "scope": [
+      "film",
+      "production"
+    ],
+    "client": "SET APRT",
+    "credit": "For SET APRT",
+    "film": true,
+    "tone": [
+      "#8a2f2f",
+      "#241010"
+    ],
+    "summary": "A Christmas-party ad for SET APRT’s Gospel Skate night: a mystery box at the door, a room full of guesses, and a pair of roller skates inside.",
+    "vimeo": null,
+    "loop": "/assets/media/gospel-skate-26/loop.mp4",
+    "cover": "/assets/media/gospel-skate-26/gospel-skate-26-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/gospel-skate-26/gospel-skate-26-dipos-planet-01.jpg",
+        "alt": "The opening wide: friends round a card game, Gospel Skate on the TV"
+      },
+      {
+        "src": "/assets/media/gospel-skate-26/gospel-skate-26-dipos-planet-02.jpg",
+        "alt": "Friends playing cards on a white couch at a Christmas party"
+      },
+      {
+        "src": "/assets/media/gospel-skate-26/gospel-skate-26-dipos-planet-03.jpg",
+        "alt": "Everyone gathering round the box on the table"
+      },
+      {
+        "src": "/assets/media/gospel-skate-26/gospel-skate-26-dipos-planet-05.jpg",
+        "alt": "Inside-the-box view: three friends peering down into the box"
+      },
+      {
+        "src": "/assets/media/gospel-skate-26/gospel-skate-26-dipos-planet-04.jpg",
+        "alt": "The room reacting as the skates come out of the box"
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/gospel-skate-26/film.mp4"
+  },
+  {
+    "slug": "set-aprt-camp-2026",
+    "title": "Set Aprt Camp ’26",
+    "year": 2026,
+    "section": "faith",
+    "scope": [
+      "photo",
+      "film"
+    ],
+    "client": null,
+    "credit": null,
+    "film": true,
+    "tone": [
+      "#6a5a48",
+      "#1d1812"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": "/assets/media/set-aprt-2026/loop.mp4",
+    "cover": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-01.jpg",
+        "alt": "Set Aprt Camp ’26, photo 1"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-02.jpg",
+        "alt": "Set Aprt Camp ’26, photo 2"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-03.jpg",
+        "alt": "Set Aprt Camp ’26, photo 3"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-04.jpg",
+        "alt": "Set Aprt Camp ’26, photo 4"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-05.jpg",
+        "alt": "Set Aprt Camp ’26, photo 5"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-06.jpg",
+        "alt": "Set Aprt Camp ’26, photo 6"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-07.jpg",
+        "alt": "Set Aprt Camp ’26, photo 7"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-08.jpg",
+        "alt": "Set Aprt Camp ’26, photo 8"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-09.jpg",
+        "alt": "Set Aprt Camp ’26, photo 9"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-10.jpg",
+        "alt": "Set Aprt Camp ’26, photo 10"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-11.jpg",
+        "alt": "Set Aprt Camp ’26, photo 11"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-12.jpg",
+        "alt": "Set Aprt Camp ’26, photo 12"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-13.jpg",
+        "alt": "Set Aprt Camp ’26, photo 13"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-14.jpg",
+        "alt": "Set Aprt Camp ’26, photo 14"
+      }
+    ],
+    "links": [
+      {
+        "label": "See the Camp Day 1 postcards on Instagram",
+        "href": "https://www.instagram.com/p/DZighKYlh-A/"
+      }
+    ],
+    "video": "/assets/media/set-aprt-2026/film.mp4"
+  },
+  {
+    "slug": "y2k-bbq-heart-city",
+    "title": "Y2K BBQ × Heart City",
+    "year": 2026,
+    "section": "faith",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#5f7a3e",
+      "#1a1f12"
+    ],
+    "summary": "A day and a night with Set Aprt: the Y2K BBQ in the park, then Heart City, an evening showcase at Studio 2020.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-01.jpg",
+        "alt": "A long line of Set Aprt guests pulling together in a tug of war in the park"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-02.jpg",
+        "alt": "A guest in a striped sweater jumping mid-game on the grass"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-03.jpg",
+        "alt": "A guest grinning and throwing up a hand sign at the BBQ"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-04.jpg",
+        "alt": "A guest laughing on a picnic table"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-05.jpg",
+        "alt": "Two friends meeting in a high five"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-06.jpg",
+        "alt": "A dance-off in the middle of a cheering crowd"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-07.jpg",
+        "alt": "A group dancing together on the grass"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-08.jpg",
+        "alt": "The Heart City room at Studio 2020, lit with string lights"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-09.jpg",
+        "alt": "A guest cheering with her arms up in the crowd"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-10.jpg",
+        "alt": "A guest laughing as he dances"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-11.jpg",
+        "alt": "A guest in an 80 jersey smiling at the camera"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-12.jpg",
+        "alt": "A performer singing with one hand raised"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-13.jpg",
+        "alt": "A performer on the floor with the crowd circled around him"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-14.jpg",
+        "alt": "A performer in a 39 jersey with his arm up as the crowd joins in"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-15.jpg",
+        "alt": "A rapper in a red cap mid-verse"
+      },
+      {
+        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-16.jpg",
+        "alt": "A performer in a City Wide Revival shirt facing the crowd"
+      }
+    ],
+    "links": [],
+    "video": null
+  },
+  {
+    "slug": "summer-fest-ad",
+    "title": "Summer Fest Campaign",
+    "year": 2026,
+    "section": "faith",
+    "scope": [
+      "film",
+      "production"
+    ],
+    "client": "My Father's House",
+    "credit": "For My Father's House",
+    "film": true,
+    "tone": [
+      "#86704a",
+      "#231d11"
+    ],
+    "summary": "An ad for Summer Fest, a festival across six churches: two athletes, a football pitch and a running track.",
+    "vimeo": null,
+    "loop": "/assets/media/summer-fest-ad/loop.mp4",
+    "cover": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-01.jpg",
+        "alt": "An athlete sitting alone on a dugout bench with his head bowed"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-02.jpg",
+        "alt": "A sprinter crouched in the blocks on a red running track"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-03.jpg",
+        "alt": "Two athletes shaking hands on a dugout bench"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-04.jpg",
+        "alt": "An overhead view of a runner crossing an empty track"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-05.jpg",
+        "alt": "An athlete standing on the track with his eyes closed"
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/summer-fest-ad/film.mp4"
+  },
+  {
+    "slug": "impact-26",
+    "title": "IMPACT ’26",
+    "year": 2026,
+    "section": "faith",
+    "scope": [
+      "photo"
+    ],
+    "client": "My Father's House",
+    "credit": "For My Father's House",
+    "film": false,
+    "tone": [
+      "#4d4740",
+      "#141210"
+    ],
+    "summary": "Night one of IMPACT ’26: worship, ministry and a room full of raised hands under stage light.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/impact-26/impact-26-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-01.jpg",
+        "alt": "IMPACT ’26, photo 1"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-02.jpg",
+        "alt": "IMPACT ’26, photo 2"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-03.jpg",
+        "alt": "IMPACT ’26, photo 3"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-04.jpg",
+        "alt": "IMPACT ’26, photo 4"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-05.jpg",
+        "alt": "IMPACT ’26, photo 5"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-06.jpg",
+        "alt": "IMPACT ’26, photo 6"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-07.jpg",
+        "alt": "IMPACT ’26, photo 7"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-08.jpg",
+        "alt": "IMPACT ’26, photo 8"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-09.jpg",
+        "alt": "IMPACT ’26, photo 9"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-10.jpg",
+        "alt": "IMPACT ’26, photo 10"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-11.jpg",
+        "alt": "IMPACT ’26, photo 11"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-12.jpg",
+        "alt": "IMPACT ’26, photo 12"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-13.jpg",
+        "alt": "IMPACT ’26, photo 13"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-14.jpg",
+        "alt": "IMPACT ’26, photo 14"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-15.jpg",
+        "alt": "IMPACT ’26, photo 15"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-16.jpg",
+        "alt": "IMPACT ’26, photo 16"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-17.jpg",
+        "alt": "IMPACT ’26, photo 17"
+      },
+      {
+        "src": "/assets/media/impact-26/impact-26-dipos-planet-18.jpg",
+        "alt": "IMPACT ’26, photo 18"
+      }
+    ],
+    "links": [],
+    "video": null
+  },
+  {
+    "slug": "graduations",
+    "title": "Graduation Portraits",
+    "year": 2026,
+    "section": "people",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#7d6c5a",
+      "#241e18"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/graduations/graduations-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-01.jpg",
+        "alt": "A graduate in a bold print dress with her feet up on a library desk"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-02.jpg",
+        "alt": "A graduate in a pinstripe suit seated by a tall window"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-03.jpg",
+        "alt": "A graduate smiling, arms crossed, between library shelves"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-04.jpg",
+        "alt": "A graduate in a pinstripe suit standing on a sweeping concrete staircase"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-05.jpg",
+        "alt": "A graduate laughing, seated on a desk in a bright hallway"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-06.jpg",
+        "alt": "A graduate seated against a concrete pillar, looking into the lens"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-07.jpg",
+        "alt": "A graduate portrait framed by colourful bookshelves"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-08.jpg",
+        "alt": "A graduate in profile, looking out the window"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-09.jpg",
+        "alt": "A graduate reading at a desk in warm library light"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-10.jpg",
+        "alt": "A graduate standing against a pillar, hand in pocket"
+      },
+      {
+        "src": "/assets/media/graduations/graduations-dipos-planet-11.jpg",
+        "alt": "A graduate in gown with diploma and flowers in front of the Carleton University backdrop"
+      }
+    ],
+    "links": [],
+    "video": null
+  },
+  {
+    "slug": "kemis-tennis",
+    "title": "Kemi on Court",
+    "year": 2026,
+    "section": "people",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#1f4a6e",
+      "#0d1a26"
+    ],
+    "summary": "A summer tennis-court shoot: crisp whites, low angles and a deep blue sky.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/kemis-tennis/kemis-tennis-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/kemis-tennis/kemis-tennis-dipos-planet-01.jpg",
+        "alt": "Two friends in white tennis kits against a deep blue sky"
+      },
+      {
+        "src": "/assets/media/kemis-tennis/kemis-tennis-dipos-planet-02.jpg",
+        "alt": "The pair leaning into a tilted frame, rackets in hand"
+      },
+      {
+        "src": "/assets/media/kemis-tennis/kemis-tennis-dipos-planet-03.jpg",
+        "alt": "Arm in arm on court, floodlights and pines behind them"
+      }
+    ],
+    "links": [],
+    "video": null
+  },
+  {
+    "slug": "scarborough-vs-ottawa-blackjacks",
+    "title": "BlackJacks Game Day",
+    "year": 2026,
+    "section": "people",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#4e5359",
+      "#141618"
+    ],
+    "summary": "Courtside at TD Place for the Ottawa BlackJacks against Scarborough: dunks, drives and the arena lights.",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-01.jpg",
+        "alt": "Two players meeting at the rim for a dunk"
+      },
+      {
+        "src": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-02.jpg",
+        "alt": "Number 9 hanging off the rim after a dunk"
+      },
+      {
+        "src": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-03.jpg",
+        "alt": "A layup through traffic under the basket"
+      },
+      {
+        "src": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-04.jpg",
+        "alt": "A free throw at the line, the arena behind him"
+      },
+      {
+        "src": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-05.jpg",
+        "alt": "A guard bringing the ball up, framed past a defender"
+      },
+      {
+        "src": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-06.jpg",
+        "alt": "Setting up the play at the top of the key"
+      },
+      {
+        "src": "/assets/media/scarborough-vs-ottawa-blackjacks/scarborough-vs-ottawa-blackjacks-dipos-planet-07.jpg",
+        "alt": "A shot from courtside, the floor reflecting the lights"
+      }
+    ],
+    "links": [],
+    "video": null,
+    "hidden": true
+  },
+  {
+    "slug": "petals-and-palettes",
+    "title": "Petals & Palettes",
+    "year": 2026,
+    "section": "people",
+    "scope": [
+      "photo",
+      "film"
+    ],
+    "client": null,
+    "credit": null,
+    "film": true,
+    "tone": [
+      "#8a6a55",
+      "#251b15"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": "/assets/media/petals-and-palettes/loop.mp4",
+    "cover": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-02.jpg",
+        "alt": "A guest serving herself from a dessert table of macarons and fruit"
+      },
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-05.jpg",
+        "alt": "A guest smiling and holding up her pink tulip painting"
+      },
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-06.jpg",
+        "alt": "A guest laughing as she shows her blue blossom painting"
+      },
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-03.jpg",
+        "alt": "Two guests concentrating on their paintings"
+      },
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-07.jpg",
+        "alt": "A guest in pink waving from behind her easel"
+      },
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-04.jpg",
+        "alt": "A finished cherry painting on a small easel among paints and flowers"
+      },
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-08.jpg",
+        "alt": "A guest holding up her green and pink leaf painting"
+      },
+      {
+        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-09.jpg",
+        "alt": "The two hosts waving goodbye from behind the dessert table"
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/petals-and-palettes/film.mp4"
+  },
+  {
+    "slug": "the-ndukas",
+    "title": "The Ndukas",
+    "year": 2026,
+    "section": "people",
+    "scope": [
+      "photo"
+    ],
+    "client": null,
+    "credit": null,
+    "film": false,
+    "tone": [
+      "#5f6b6a",
+      "#151b1b"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": null,
+    "cover": null,
+    "gallery": [],
+    "links": [],
+    "video": null,
+    "hidden": true
+  },
+  {
+    "slug": "banff",
+    "title": "Banff Postcards",
+    "year": 2026,
+    "section": "people",
+    "scope": [
+      "photo",
+      "film"
+    ],
+    "client": null,
+    "credit": null,
+    "film": true,
+    "tone": [
+      "#5f6b6a",
+      "#151b1b"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": "/assets/media/banff/loop.mp4",
+    "cover": "/assets/media/banff/banff-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-01.jpg",
+        "alt": "Snow-capped peaks above a pine forest",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-02.jpg",
+        "alt": "Cascade Mountain under a clear blue sky"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-03.jpg",
+        "alt": "A range of snowy peaks stretching into the distance",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-04.jpg",
+        "alt": "Frozen Lake Louise between mountain walls",
+        "wide": true
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/banff/film.mp4"
+  },
+  {
+    "slug": "f1-montreal",
+    "title": "Montréal Grand Prix",
+    "year": 2026,
+    "section": "people",
+    "scope": [
+      "photo",
+      "film"
+    ],
+    "client": null,
+    "credit": null,
+    "film": true,
+    "tone": [
+      "#6e4b43",
+      "#1f1411"
+    ],
+    "summary": "",
+    "vimeo": null,
+    "loop": null,
+    "cover": "/assets/media/f1-montreal/f1-montreal-dipos-planet-cover.jpg",
+    "gallery": [
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-01.jpg",
+        "alt": "Two cars racing below a packed grandstand at the Montréal circuit"
+      },
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-02.jpg",
+        "alt": "Wide view of the grandstand and track from the stands",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-03.jpg",
+        "alt": "A Red Bull car blurring past the catch fence",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-04.jpg",
+        "alt": "A Formula 1 car on a red carpet in a shopping centre"
+      },
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-06.jpg",
+        "alt": "A metro train pulling into a busy station on race weekend"
+      },
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-05.jpg",
+        "alt": "A motorcyclist riding toward the sunset down a downtown street",
+        "wide": true
+      },
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-07.jpg",
+        "alt": "A lime green sports car on display outside a store"
+      }
+    ],
+    "links": [],
+    "video": "/assets/media/f1-montreal/postcards.mp4",
+    "videoTall": false,
+    "moreVideos": [
+      {
+        "src": "/assets/media/f1-montreal/film.mp4",
+        "title": "F1 weekend carousel (vertical)",
+        "tall": true,
+        "poster": "/assets/media/f1-montreal/f1-montreal-dipos-planet-carousel-poster.jpg"
+      }
+    ],
+    "videoPoster": "/assets/media/f1-montreal/f1-montreal-dipos-planet-postcards-poster.jpg"
+  }
+]

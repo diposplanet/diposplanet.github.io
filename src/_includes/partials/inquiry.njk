@@ -1,0 +1,31 @@
+<form class="form" data-inquiry data-email="{{ site.email }}" novalidate>
+  <div class="row2">
+    <label>Name<input name="name" autocomplete="name" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+  </div>
+  <label>What do you need?
+    <select name="need" required>
+      <option value="">Choose one</option>
+      {%- for s in services %}<option>{{ s.title }}</option>{% endfor %}
+      <option>Wedding or proposal</option>
+      <option value="other">Something else</option>
+    </select>
+  </label>
+  <label data-other hidden>Tell me what it is<input name="other"></label>
+  <details class="form__more"><summary>More details (optional)</summary>
+    <div class="row2">
+      <label>Date<input name="date" type="date"></label>
+      <label>Location<input name="location" placeholder="City or venue"></label>
+    </div>
+    <div class="row2">
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>How did you hear about me?
+        <select name="heard"><option value="">Choose one</option><option>Instagram</option><option>A friend</option><option>Saw my work at an event</option><option>Other</option></select>
+      </label>
+    </div>
+  </details>
+  <label>Message<textarea name="message" rows="4" placeholder="What's the occasion, and what would you love to come away with?"></textarea></label>
+  <label class="form__consent"><input type="checkbox" name="consent" required> I'm happy for Dipo to use these details to reply to my inquiry. <a href="{{ '/privacy/' | url }}">Privacy</a></label>
+  <button class="btn" type="submit">Send inquiry</button>
+  <p class="form__msg" role="status" aria-live="polite"></p>
+</form>

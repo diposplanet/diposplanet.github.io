@@ -1,0 +1,10 @@
+{#- One media frame. Uses the real cover/loop when set, otherwise a tinted placeholder. -#}
+<div class="frame{% if extra %} {{ extra }}{% endif %}" style="--a:{{ p.tone[0] }};--b:{{ p.tone[1] }}">
+  {%- if p.loop and wantLoop %}
+  <video class="frame__media" src="{{ p.loop | url }}" muted loop playsinline preload="none" {% if p.cover %}poster="{{ p.cover | url }}"{% endif %} data-autoplay></video>
+  {%- elif p.cover %}
+  <img class="frame__media" src="{{ p.cover | url }}" alt="{{ alt or p.title }}" loading="lazy" decoding="async">
+  {%- else %}
+  <span class="frame__ph">{{ label or "Placeholder" }}</span>
+  {%- endif %}
+</div>

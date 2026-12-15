@@ -1,0 +1,13 @@
+{
+  "name": "diposplanet-site",
+  "private": true,
+  "description": "Dipo's Planet portfolio site",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.2"
+  },
+  "type": "module"
+}

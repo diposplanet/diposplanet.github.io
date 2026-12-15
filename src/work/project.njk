@@ -1,0 +1,75 @@
+---
+layout: layouts/base.njk
+bodyClass: project
+pagination:
+  data: collections.shownProjects
+  size: 1
+  alias: p
+permalink: "/work/{{ p.slug }}/"
+eleventyComputed:
+  title: "{{ p.title }}"
+  description: "{{ p.summary or (p.title + ' (' + p.year + '): ' + (p.scope | scopeLabel) + ' by Dipo, Dipo\\'s Planet, Ottawa.') }}"
+  ogImage: "{{ p.cover }}"
+---
+{%- set i = pagination.pageNumber %}
+{%- set shown = collections.shownProjects %}
+{%- set prev = shown[i - 1] if i > 0 else shown[shown.length - 1] %}
+{%- set next = shown[i + 1] if i < shown.length - 1 else shown[0] %}
+{%- set sec = sections | byId(p.section) %}
+<article class="band proj">
+  <div class="wrap">
+    <a class="back" href="{{ '/#work' | url }}">← All work</a>
+    <p class="chip chip--solid">{{ p.scope | scopeLabel }}</p>
+    <h1 class="h1 proj__title">{{ p.title }}</h1>
+    <dl class="meta">
+      <div><dt>Client</dt><dd>{{ p.client or "To confirm" }}</dd></div>
+      <div><dt>Year</dt><dd>{{ p.year }}</dd></div>
+      <div><dt>Section</dt><dd>{{ sec.title }}</dd></div>
+      <div><dt>Scope</dt><dd>{{ p.scope | scopeLabel }}</dd></div>
+    </dl>
+    <p class="lede">{{ p.summary or "Project description to be written with Dipo." }}</p>
+
+    {%- if p.vimeo %}
+    <div class="embed"><iframe src="https://player.vimeo.com/video/{{ p.vimeo }}?dnt=1&title=0&byline=0&portrait=0" title="{{ p.title }} film" allow="autoplay; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+    {%- elif p.youtube %}
+    <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ p.youtube }}?rel=0&modestbranding=1" title="{{ p.title }} film" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe></div>
+    {%- elif p.video %}
+    <div class="embed{% if p.videoTall %} embed--tall{% endif %}"><video src="{{ p.video | url }}" {% if p.videoPoster or p.cover %}poster="{{ (p.videoPoster or p.cover) | url }}"{% endif %} controls playsinline preload="metadata" title="{{ p.title }} film"></video></div>
+    {%- else %}
+    {% set extra = "frame--wide" %}{% set label = "Full film (Vimeo)" if p.film else "Hero photo" %}{% set wantLoop = true %}{% include "partials/frame.njk" %}{% set wantLoop = false %}
+    {%- endif %}
+    {%- for x in p.moreVideos or [] %}
+    <figure class="more-film">
+      <div class="embed{% if x.tall %} embed--tall{% endif %}"><video src="{{ x.src | url }}" {% if x.poster %}poster="{{ x.poster | url }}"{% endif %} controls playsinline preload="metadata" title="{{ x.title }}"></video></div>
+      <figcaption>{{ x.title }}</figcaption>
+    </figure>
+    {%- endfor %}
+
+    {%- if p.gallery.length %}
+    <div class="gallery{% if p.gallery.length > 6 %} gallery--dense{% endif %}">
+        {%- for g in p.gallery %}{% set sz = g.src | imgSize %}
+        <figure class="gallery__item" style="--ar:{{ (sz.w / sz.h) | round(4) }}"><img src="{{ g.src | url }}" alt="{{ g.alt }}" width="{{ sz.w }}" height="{{ sz.h }}" loading="lazy" decoding="async"></figure>
+        {%- endfor %}
+    </div>
+    {%- elif not p.cover %}
+    <div class="gallery gallery--ph">
+        {%- for k in range(0, 5) %}
+        {% set extra = "gallery__item gallery__item--wide" if k == 2 else "gallery__item" %}{% set label = "Photo" %}{% include "partials/frame.njk" %}
+        {%- endfor %}
+    </div>
+    {%- endif %}
+
+    {%- if p.links and p.links.length %}
+    <ul class="links">
+      {%- for l in p.links %}<li><a class="btn btn--ghost" href="{{ l.href }}" rel="noopener">{{ l.label }} <span aria-hidden="true">↗</span></a></li>{% endfor %}
+    </ul>
+    {%- endif %}
+    {%- if site.draft and p.draftNote %}<p class="draftnote">Draft note: {{ p.draftNote }}</p>{% endif %}
+
+    <nav class="pn" aria-label="More projects">
+      <a href="{{ ('/work/' + prev.slug + '/') | url }}"><small>Previous</small>{{ prev.title }}</a>
+      <a href="{{ ('/work/' + next.slug + '/') | url }}"><small>Next</small>{{ next.title }}</a>
+    </nav>
+    <div class="proj__cta"><a class="btn" href="{{ '/#contact' | url }}">Like what you see? Let's talk</a></div>
+  </div>
+</article>

@@ -1,0 +1,6 @@
+[
+  { "id": "love", "title": "Love Stories", "blurb": "Weddings, engagements and announcements." },
+  { "id": "brands", "title": "Brands & Events", "blurb": "Launches, ads, festivals and event films." },
+  { "id": "faith", "title": "Faith", "blurb": "Worship nights, conferences and church films." },
+  { "id": "people", "title": "People & Lifestyle", "blurb": "Portraits, graduations, sport and personal work." }
+]

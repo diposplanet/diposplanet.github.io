@@ -1,0 +1,8 @@
+[
+  { "title": "Cinematography & event films", "text": "Recaps, ads and short brand films, shot and graded with a cinematic eye.", "icon": "film" },
+  { "title": "Photography", "text": "Events, portraits, graduations, weddings and proposals.", "icon": "camera" },
+  { "title": "Live production & livestreams", "text": "Multicam switching and streaming for services, conferences and events.", "icon": "live" },
+  { "title": "Recordings & music sessions", "text": "Multicam podcast, worship and music recordings, captured clean.", "icon": "mic" },
+  { "title": "Editing & colour grading", "text": "Clean edits and colour grades, including footage you already have.", "icon": "edit" },
+  { "title": "Creative direction", "text": "Concepts, shot planning and camera plans before the day.", "icon": "spark" }
+]

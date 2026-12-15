@@ -1,0 +1,13 @@
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__big">Let's <span class="footer__word" data-words="film,capture,produce,stream,create">film</span><br>something real together.</p>
+    <div class="footer__row">
+      <span>{{ site.name }} · {{ site.city }}</span>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a href="https://instagram.com/{{ site.instagram }}">Instagram</a>
+      <a href="{{ '/privacy/' | url }}">Privacy</a>
+      <span>© {{ "now" | year }} {{ site.name }}</span>
+    </div>
+  </div>
+</footer>
+<a class="fab" href="{{ '/#contact' | url }}" aria-label="Contact Dipo">{% include "partials/icon-mail.njk" %}</a>

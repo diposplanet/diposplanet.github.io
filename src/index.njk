@@ -1,0 +1,187 @@
+---
+layout: layouts/base.njk
+bodyClass: home
+---
+{# ---------- Hero ---------- #}
+<header class="band hero" id="top">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="badge"><i aria-hidden="true"></i>{{ site.status }}</p>
+      <h1 class="h1"><span class="dim">{{ site.tagline[0] }}</span> {{ site.tagline[1] }}</h1>
+      <p class="hero__disc">{{ site.disciplines }}</p>
+      <p class="lede">Hi, I'm <b>Dipo</b>, the photographer and filmmaker behind <b>{{ site.name }}</b>, based out of <b>Ottawa</b>.</p>
+      <p class="lede">I shoot events, people and brands, and I run production for livestreams, multicam recordings and music sessions.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#contact">Start a project</a>
+        <a class="btn btn--ghost" href="#work">See the work</a>
+      </div>
+    </div>
+    <div class="stack" data-stack aria-label="Featured work. Drag or swipe the top print to see the next one.">
+      {%- for slug in ["eden","f1-montreal","set-aprt-camp-2026","banff","petals-and-palettes"] %}
+        {%- set p = projects | bySlug(slug) %}
+        <a class="print" href="{{ ('/work/' + p.slug + '/') | url }}" draggable="false">
+          {% set extra = "print__frame" %}{% set label = "" %}{% include "partials/frame.njk" %}
+          <span class="print__cap">{{ p.title }}</span>
+        </a>
+      {%- endfor %}
+      <p class="stack__hint">Drag to flick through</p>
+    </div>
+  </div>
+</header>
+
+{# ---------- Showreel: grows to full width as it scrolls in ---------- #}
+<section class="showreel" data-showreel aria-label="Showreel">
+  <div class="wrap">
+    <div class="showreel__frame" data-showreel-frame>
+      {%- if site.showreel.loop %}
+      <video class="showreel__media" src="{{ site.showreel.loop | url }}" {% if site.showreel.poster %}poster="{{ site.showreel.poster | url }}"{% endif %} muted loop playsinline preload="none" data-autoplay></video>
+      {%- else %}
+      <div class="showreel__ph" aria-hidden="true"><span></span><span></span><span></span></div>
+      {%- endif %}
+      <div class="showreel__overlay">
+        <p class="showreel__title"><span class="dim">Showreel</span> {{ "now" | year }}</p>
+        {%- if site.showreel.vimeo %}
+        <button class="showreel__play" type="button" data-vimeo="{{ site.showreel.vimeo }}" aria-label="Play the full showreel with sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Watch with sound</span>
+        </button>
+        {%- elif not site.showreel.loop %}
+        <p class="showreel__soon">Coming soon</p>
+        {%- endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ---------- Reel: frames that move as you scroll ---------- #}
+<section class="reel" data-reel aria-label="A strip of frames from recent work">
+  <div class="reel__sticky">
+    <p class="reel__label wrap">Recent frames</p>
+    <div class="reel__track" data-reel-track>
+      {%- for p in projects | shown %}{% if loop.index0 % 2 == 0 %}
+      <a class="reel__cell" href="{{ ('/work/' + p.slug + '/') | url }}">
+        {% set extra = "" %}{% set label = p.title %}{% include "partials/frame.njk" %}
+      </a>
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ---------- Work ---------- #}
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="work__top">
+      <h2 class="h2"><span class="dim">Selected</span> work.</h2>
+      <div class="seg" role="group" aria-label="Filter work" data-filter>
+        <span class="seg__pill" aria-hidden="true"></span>
+        <button type="button" aria-pressed="true" data-f="all">All</button>
+        <button type="button" aria-pressed="false" data-f="film">Film</button>
+        <button type="button" aria-pressed="false" data-f="photo">Photo</button>
+        <button type="button" aria-pressed="false" data-f="production">Production</button>
+      </div>
+    </div>
+    {%- for s in sections %}
+    {%- set list = projects | shown | inSection(s.id) %}
+    <div class="group" data-group>
+      <h3 class="group__title">{{ s.title }} <span data-count>{{ list.length }}</span></h3>
+      <div class="grid">
+        {%- for p in list %}
+        <a class="card" href="{{ ('/work/' + p.slug + '/') | url }}" data-scope="{{ p.scope | join(' ') }}">
+          {% set extra = "card__frame" %}{% set label = ("Loop" if p.film else "Photo") + " placeholder" %}{% set wantLoop = true %}{% include "partials/frame.njk" %}{% set wantLoop = false %}
+          <span class="chip">{{ p.scope | scopeLabel }}</span>
+          <span class="card__cap"><b>{{ p.title }}</b><small>{{ p.year }}{% if p.credit %} · {{ p.credit }}{% endif %}</small></span>
+        </a>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+{# ---------- Behind the scenes ---------- #}
+{%- if bts.items.length %}
+<section class="band" id="bts">
+  <div class="wrap">
+    <h2 class="h2"><span class="dim">Behind</span> the scenes.</h2>
+    <p class="lede">{{ bts.intro }}</p>
+    <div class="bts">
+      {%- for b in bts.items %}
+      <figure class="bts__item{% if b.tall %} bts__item--tall{% endif %}">
+        {%- if b.video %}
+        <video src="{{ b.video | url }}" {% if b.poster %}poster="{{ b.poster | url }}"{% endif %} muted loop playsinline preload="none" data-autoplay aria-label="{{ b.alt }}"></video>
+        {%- else %}
+        <img src="{{ b.src | url }}" alt="{{ b.alt }}" loading="lazy" decoding="async">
+        {%- endif %}
+        {%- if b.caption %}<figcaption>{{ b.caption }}</figcaption>{% endif %}
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{# ---------- Services ---------- #}
+<section class="band" id="services">
+  <div class="wrap two">
+    <div>
+      <h2 class="h2"><span class="dim">Services that</span> tell your story.</h2>
+      <p class="lede">From one camera to a full multicam crew. Every project is planned, shot and finished by me, with trusted crew brought in when the day needs more hands.</p>
+    </div>
+    <ul class="svc">
+      {%- for s in services %}
+      <li><span class="svc__ic">{% set name = s.icon %}{% include "partials/icon.njk" %}</span><div><b>{{ s.title }}</b><span>{{ s.text }}</span></div></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+{# ---------- About ---------- #}
+<section class="band" id="about">
+  <div class="wrap">
+    <h2 class="h2"><span class="dim">Intentional, polished,</span> and real.</h2>
+    <div class="two two--about">
+      <div class="frame frame--portrait" style="--a:#7d6452;--b:#1e1712"><span class="frame__ph">Portrait of Dipo</span></div>
+      <div class="prose">
+        <p class="strong">I picked up a camera and never saw things the same again.</p>
+        <p>What started as simple moments grew into storytelling: photography, film, creative direction, and now live production for churches, events and artists.</p>
+        <p>I make work that blends emotion, style and intention. Whether it's a portrait, an ad, a recap or a livestream, the goal is the same: something that feels cinematic but never fake, and stays with you.</p>
+        <p>{{ site.name }} is a one-person studio. When a job needs more, I bring in crew I trust.</p>
+        <p class="strong">Because in the end, the details bring everything to life.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ---------- FAQ ---------- #}
+<section class="band">
+  <div class="wrap two two--faq">
+    <div>
+      <h2 class="h2"><span class="dim">Your questions</span> answered.</h2>
+      <div class="faq">
+        {%- for f in faq %}
+        <details{% if loop.first %} open{% endif %}><summary><i>{{ loop.index | pad2 }}</i>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+        {%- endfor %}
+      </div>
+    </div>
+    <aside class="mailcard">
+      <h3><span class="dim">Have a question?</span> Send me an email.</h3>
+      <p>Tell me what you're planning and I'll help you shape it.</p>
+      <a class="btn" href="mailto:{{ site.email }}">Email me</a>
+    </aside>
+  </div>
+</section>
+
+{# ---------- Contact ---------- #}
+<section class="band" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2 class="h2"><span class="dim">Let's make</span> something.</h2>
+      <p class="lede">Share a few details and I'll get back to you.</p>
+      <div class="reach">
+        <a href="tel:{{ site.phoneHref }}">{{ site.phone }}</a>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a href="https://instagram.com/{{ site.instagram }}">Instagram</a>
+      </div>
+    </div>
+    {% include "partials/inquiry.njk" %}
+  </div>
+</section>
