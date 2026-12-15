@@ -436,14 +436,14 @@
     "scope": [
       "film"
     ],
-    "client": null,
+    "client": "SET APRT",
     "credit": null,
     "film": true,
     "tone": [
       "#5d6a4f",
       "#161b12"
     ],
-    "summary": "",
+    "summary": "Eden, an evening hosted by SET APRT: dressed-up guests, warm golden light, and a dance floor under blue light.",
     "vimeo": null,
     "loop": "/assets/media/eden/loop.mp4",
     "cover": "/assets/media/eden/eden-dipos-planet-cover.jpg",
@@ -532,14 +532,14 @@
       "photo",
       "film"
     ],
-    "client": null,
+    "client": "SET APRT",
     "credit": null,
     "film": true,
     "tone": [
       "#6a5a48",
       "#1d1812"
     ],
-    "summary": "",
+    "summary": "Postcards from SET APRT's camp: the lake, the woods, the bus ride and friends making memories.",
     "vimeo": null,
     "loop": "/assets/media/set-aprt-2026/loop.mp4",
     "cover": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-cover.jpg",
@@ -617,7 +617,7 @@
     "scope": [
       "photo"
     ],
-    "client": null,
+    "client": "SET APRT",
     "credit": null,
     "film": false,
     "tone": [
@@ -737,6 +737,38 @@
       {
         "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-05.jpg",
         "alt": "An athlete standing on the track with his eyes closed"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-06.jpg",
+        "alt": "Slow-shutter blur of a footballer dribbling, from the teaser"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-07.jpg",
+        "alt": "A football resting on the pitch lines"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-08.jpg",
+        "alt": "Footballer in a blue kit, close up"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-09.jpg",
+        "alt": "Footballer in profile against the sky"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-10.jpg",
+        "alt": "Cleats and a ball beside the bench"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-11.jpg",
+        "alt": "Lacing up trainers on the turf"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-12.jpg",
+        "alt": "Hands open in prayer on the bench"
+      },
+      {
+        "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-13.jpg",
+        "alt": "Sprinter dropping into the blocks"
       }
     ],
     "links": [],
@@ -853,7 +885,7 @@
       "#7d6c5a",
       "#241e18"
     ],
-    "summary": "",
+    "summary": "Graduation portraits on campus: libraries, staircases and sunlit halls, each grad in their own style.",
     "vimeo": null,
     "loop": null,
     "cover": "/assets/media/graduations/graduations-dipos-planet-cover.jpg",
@@ -1011,7 +1043,7 @@
       "#8a6a55",
       "#251b15"
     ],
-    "summary": "",
+    "summary": "Petals & Palettes, a sip-and-paint afternoon: brushes, canvases, a grazing table and finished pieces held up with pride.",
     "vimeo": null,
     "loop": "/assets/media/petals-and-palettes/loop.mp4",
     "cover": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-cover.jpg",
@@ -1092,7 +1124,7 @@
       "#5f6b6a",
       "#151b1b"
     ],
-    "summary": "",
+    "summary": "Postcards from a trip to Banff: snow-capped peaks, glacier lakes and mountain roads.",
     "vimeo": null,
     "loop": "/assets/media/banff/loop.mp4",
     "cover": "/assets/media/banff/banff-dipos-planet-cover.jpg",
@@ -1115,6 +1147,46 @@
         "src": "/assets/media/banff/banff-dipos-planet-04.jpg",
         "alt": "Frozen Lake Louise between mountain walls",
         "wide": true
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-05.jpg",
+        "alt": "Looking out over a frozen Lake Louise"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-06.jpg",
+        "alt": "Gondola rising over the pine forest"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-07.jpg",
+        "alt": "Snow-capped peaks under a deep blue sky"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-08.jpg",
+        "alt": "Toasting a marshmallow at the summit"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-09.jpg",
+        "alt": "Green valley below the mountains"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-10.jpg",
+        "alt": "A bighorn sheep on the rocks"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-11.jpg",
+        "alt": "Mountain ridges from the lookout"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-12.jpg",
+        "alt": "Pines and peaks from the viewing deck"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-13.jpg",
+        "alt": "Canadian flag on the summit deck"
+      },
+      {
+        "src": "/assets/media/banff/banff-dipos-planet-14.jpg",
+        "alt": "Banff Avenue storefronts"
       }
     ],
     "links": [],
@@ -1136,7 +1208,7 @@
       "#6e4b43",
       "#1f1411"
     ],
-    "summary": "",
+    "summary": "A weekend at the Montréal Grand Prix: the track, the crowds and the city around the race.",
     "vimeo": null,
     "loop": null,
     "cover": "/assets/media/f1-montreal/f1-montreal-dipos-planet-cover.jpg",
