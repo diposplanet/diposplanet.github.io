@@ -33,5 +33,6 @@
   </main>
   {% include "partials/footer.njk" %}
   <script src="{{ '/assets/js/site.js' | url }}" defer></script>
+{% if not site.draft %}<script data-goatcounter="https://diposplanet.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>
