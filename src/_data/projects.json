@@ -133,22 +133,23 @@
   },
   {
     "slug": "minto-apartments",
-    "title": "Minto: Lifestyle Campaign",
+    "title": "Dogs are welcome too",
     "year": 2025,
     "section": "brands",
     "scope": [
+      "film",
       "photo"
     ],
-    "client": null,
-    "credit": null,
-    "film": false,
+    "client": "Minto Apartments",
+    "credit": "With Pano Media",
+    "film": true,
     "tone": [
       "#4f5a5e",
       "#151a1c"
     ],
-    "summary": "Lifestyle stills from a Minto apartments ad shoot: residents and their dogs at home, in the kitchen and around the courtyard.",
+    "summary": "A commercial for Minto’s 88 Beechwood apartments, made with Pano Media: the dogs at home, in the elevator, at the pet store and out in the park. Stills from the shoot are below.",
     "vimeo": null,
-    "loop": null,
+    "loop": "/assets/media/minto-apartments/loop.mp4",
     "cover": "/assets/media/minto-apartments/minto-apartments-dipos-planet-cover.jpg",
     "gallery": [
       {
@@ -189,7 +190,9 @@
       }
     ],
     "links": [],
-    "video": null
+    "video": "/assets/media/minto-apartments/film.mp4",
+    "videoTall": true,
+    "videoPoster": "/assets/media/minto-apartments/minto-apartments-dipos-planet-poster.jpg"
   },
   {
     "slug": "fit-fest-25",
