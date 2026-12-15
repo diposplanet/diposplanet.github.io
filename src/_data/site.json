@@ -13,12 +13,82 @@
   "phoneHref": "+14379552369",
   "instagram": "diposplanet",
   "status": "Available for inquiries",
-  "workedWith": ["SET APRT", "My Father's House", "7Studios", "Olu Vision Media", "Pano Media", "Minto Apartments", "Campus Rush"],
+  "workedWith": [
+    "SET APRT",
+    "My Father's House",
+    "7Studios",
+    "Olu Vision Media",
+    "Pano Media",
+    "Minto Apartments",
+    "Campus Rush"
+  ],
   "draft": false,
   "showreel": {
     "loop": "/assets/media/showreel/showreel.mp4",
     "poster": "/assets/media/showreel/showreel-dipos-planet-poster.jpg",
     "vimeo": null,
     "length": "0:30"
-  }
+  },
+  "recentFrames": [
+    {
+      "slug": "gospel-skate-26",
+      "src": "/assets/media/gospel-skate-26/gospel-skate-26-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "summer-fest-ad",
+      "src": "/assets/media/summer-fest-ad/summer-fest-ad-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "impact-26",
+      "src": "/assets/media/impact-26/impact-26-dipos-planet-25.jpg"
+    },
+    {
+      "slug": "the-25th-one-year",
+      "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "minto-apartments",
+      "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "ninas-announcement",
+      "src": "/assets/media/ninas-announcement/ninas-announcement-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "banff",
+      "src": "/assets/media/banff/banff-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "fit-fest-25",
+      "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "set-aprt-camp-2026",
+      "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "eden",
+      "src": "/assets/media/eden/eden-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "impact-26",
+      "src": "/assets/media/impact-26/impact-26-dipos-planet-55.jpg"
+    },
+    {
+      "slug": "y2k-bbq-heart-city",
+      "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "f1-montreal",
+      "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "petals-and-palettes",
+      "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-cover.jpg"
+    },
+    {
+      "slug": "dear-esther",
+      "src": "/assets/media/dear-esther/dear-esther-dipos-planet-01.jpg"
+    }
+  ]
 }

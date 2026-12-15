@@ -69,11 +69,11 @@ bodyClass: home
       </div>
     </div>
     <div class="reel__track" data-reel-track tabindex="0">
-      {%- for p in projects | shown %}{% if loop.index0 % 2 == 0 %}
-      <a class="reel__cell" href="{{ ('/work/' + p.slug + '/') | url }}">
-        {% set extra = "" %}{% set label = p.title %}{% include "partials/frame.njk" %}
+      {%- for f in site.recentFrames %}{% set p = projects | bySlug(f.slug) %}
+      <a class="reel__cell" href="{{ ('/work/' + f.slug + '/') | url }}">
+        <div class="frame" style="--a:{{ p.tone[0] }};--b:{{ p.tone[1] }}"><img class="frame__media" src="{{ f.src | url }}" alt="{{ p.title }}" loading="lazy" decoding="async"></div>
       </a>
-      {%- endif %}{% endfor %}
+      {%- endfor %}
     </div>
   </div>
 </section>
