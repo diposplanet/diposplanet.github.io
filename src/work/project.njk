@@ -22,11 +22,11 @@ eleventyComputed:
     <p class="chip chip--solid">{{ p.scope | scopeLabel }}</p>
     <h1 class="h1 proj__title">{{ p.title }}</h1>
     <dl class="meta">
-      <div><dt>Client</dt><dd>{{ p.client or "To confirm" }}</dd></div>
+      {% if p.client %}<div><dt>Client</dt><dd>{{ p.client }}</dd></div>{% endif %}
       <div><dt>Section</dt><dd>{{ sec.title }}</dd></div>
       <div><dt>Scope</dt><dd>{{ p.scope | scopeLabel }}</dd></div>
     </dl>
-    <p class="lede">{{ p.summary or "Project description to be written with Dipo." }}</p>
+    {% if p.summary %}<p class="lede">{{ p.summary }}</p>{% endif %}
 
     {%- if p.vimeo %}
     <div class="embed"><iframe src="https://player.vimeo.com/video/{{ p.vimeo }}?dnt=1&title=0&byline=0&portrait=0" title="{{ p.title }} film" allow="autoplay; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
