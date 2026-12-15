@@ -38,10 +38,6 @@
         "alt": "David in profile, smiling"
       },
       {
-        "src": "/assets/media/dear-esther/dear-esther-dipos-planet-05.jpg",
-        "alt": "David talking to the camera"
-      },
-      {
         "src": "/assets/media/dear-esther/dear-esther-dipos-planet-06.jpg",
         "alt": "David smiling as he looks down"
       },
@@ -58,8 +54,12 @@
         "alt": "David turning a model vintage car in his hands"
       },
       {
-        "src": "/assets/media/dear-esther/dear-esther-dipos-planet-10.jpg",
-        "alt": "David smiling at the camera"
+        "src": "/assets/media/dear-esther/dear-esther-dipos-planet-11.jpg",
+        "alt": "A stack of books with the model car and printed photos of the couple"
+      },
+      {
+        "src": "/assets/media/dear-esther/dear-esther-dipos-planet-12.jpg",
+        "alt": "David smiling at the camera, the model car in his lap"
       }
     ],
     "links": [],
@@ -211,10 +211,6 @@
     "loop": null,
     "cover": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-cover.jpg",
     "gallery": [
-      {
-        "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-01.jpg",
-        "alt": "Fit Fest ’25, photo 1"
-      },
       {
         "src": "/assets/media/fit-fest-25/fit-fest-25-dipos-planet-02.jpg",
         "alt": "Fit Fest ’25, photo 2"
@@ -372,11 +368,6 @@
       {
         "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-07.jpg",
         "alt": "Two members throwing up peace signs"
-      },
-      {
-        "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-08.jpg",
-        "alt": "A host in a club hoodie addressing the packed room",
-        "wide": true
       },
       {
         "src": "/assets/media/the-25th-one-year/the-25th-one-year-dipos-planet-09.jpg",
@@ -543,10 +534,6 @@
         "alt": "Two guests embracing"
       },
       {
-        "src": "/assets/media/eden/eden-dipos-planet-09.jpg",
-        "alt": "A guest dancing under blue light in a crowded room"
-      },
-      {
         "src": "/assets/media/eden/eden-dipos-planet-10.jpg",
         "alt": "Guests gathered around a painting"
       },
@@ -661,10 +648,6 @@
     "cover": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-cover.jpg",
     "gallery": [
       {
-        "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-01.jpg",
-        "alt": "Set Aprt Camp ’26, photo 1"
-      },
-      {
         "src": "/assets/media/set-aprt-2026/set-aprt-2026-dipos-planet-02.jpg",
         "alt": "Set Aprt Camp ’26, photo 2"
       },
@@ -764,10 +747,6 @@
       {
         "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-05.jpg",
         "alt": "Two friends meeting in a high five"
-      },
-      {
-        "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-06.jpg",
-        "alt": "A dance-off in the middle of a cheering crowd"
       },
       {
         "src": "/assets/media/y2k-bbq-heart-city/y2k-bbq-heart-city-dipos-planet-07.jpg",
@@ -911,10 +890,6 @@
     "cover": "/assets/media/impact-26/impact-26-dipos-planet-cover.jpg",
     "gallery": [
       {
-        "src": "/assets/media/impact-26/impact-26-dipos-planet-01.jpg",
-        "alt": "IMPACT ’26, photo 1"
-      },
-      {
         "src": "/assets/media/impact-26/impact-26-dipos-planet-02.jpg",
         "alt": "IMPACT ’26, photo 2"
       },
@@ -1019,10 +994,6 @@
         "alt": "A graduate smiling, arms crossed, between library shelves"
       },
       {
-        "src": "/assets/media/graduations/graduations-dipos-planet-04.jpg",
-        "alt": "A graduate in a pinstripe suit standing on a sweeping concrete staircase"
-      },
-      {
         "src": "/assets/media/graduations/graduations-dipos-planet-05.jpg",
         "alt": "A graduate laughing, seated on a desk in a bright hallway"
       },
@@ -1088,7 +1059,8 @@
       }
     ],
     "links": [],
-    "video": null
+    "video": null,
+    "hidden": true
   },
   {
     "slug": "scarborough-vs-ottawa-blackjacks",
@@ -1203,14 +1175,6 @@
       {
         "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-11.jpg",
         "alt": "A guest showing her painting of pink blossoms"
-      },
-      {
-        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-12.jpg",
-        "alt": "A guest waving from her easel"
-      },
-      {
-        "src": "/assets/media/petals-and-palettes/petals-and-palettes-dipos-planet-13.jpg",
-        "alt": "Two hosts waving beside the dessert table"
       }
     ],
     "links": [],
@@ -1385,16 +1349,20 @@
         "alt": "A full grandstand behind the track fence"
       },
       {
-        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-10.jpg",
-        "alt": "A metro train pulling into a busy station"
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-13.jpg",
+        "alt": "Sunset over the highway on the drive in"
       },
       {
-        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-11.jpg",
-        "alt": "A hypercar on display in a shopping centre"
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-14.jpg",
+        "alt": "A car rounding the track past the grandstand"
       },
       {
-        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-12.jpg",
-        "alt": "Sunset down a downtown Montréal street"
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-15.jpg",
+        "alt": "A Mercedes F1 car on display in a shopping centre"
+      },
+      {
+        "src": "/assets/media/f1-montreal/f1-montreal-dipos-planet-16.jpg",
+        "alt": "A sea of fans on the grounds"
       }
     ],
     "links": [],
