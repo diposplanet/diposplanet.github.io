@@ -133,7 +133,7 @@
   },
   {
     "slug": "minto-apartments",
-    "title": "Humans are welcome too",
+    "title": "Minto: People are welcome too",
     "year": 2025,
     "section": "brands",
     "scope": [
@@ -149,17 +149,15 @@
     ],
     "summary": "A commercial for Minto’s 88 Beechwood apartments, made with Pano Media: the dogs at home, in the elevator, at the pet store and out in the park. Stills from the shoot are below.",
     "vimeo": null,
-    "loop": "/assets/media/minto-apartments/loop.mp4",
     "cover": "/assets/media/minto-apartments/minto-apartments-dipos-planet-cover.jpg",
     "gallery": [
       {
-        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-01.jpg",
-        "alt": "A smiling resident crouched beside his golden retriever in the courtyard",
-        "wide": true
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-19.jpg",
+        "alt": "A shepherd dog relaxing on the couch in a sunlit apartment"
       },
       {
-        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-02.jpg",
-        "alt": "A resident on a sofa with two small dogs in a bright living room",
+        "src": "/assets/media/minto-apartments/minto-apartments-dipos-planet-01.jpg",
+        "alt": "A smiling resident crouched beside his golden retriever in the courtyard",
         "wide": true
       },
       {
