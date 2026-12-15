@@ -1230,6 +1230,9 @@
     "vimeo": null,
     "loop": null,
     "cover": "/assets/media/graduations/graduations-dipos-planet-cover.jpg",
+    "heroFull": true,
+    "galleryLarge": true,
+    "coverAlt": "A graduate in a pinstripe suit at the foot of a curved, lit staircase",
     "gallery": [
       {
         "src": "/assets/media/graduations/graduations-dipos-planet-01.jpg",

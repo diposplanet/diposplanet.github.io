@@ -33,6 +33,8 @@ eleventyComputed:
     <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ p.youtube }}?rel=0&modestbranding=1" title="{{ p.title }} film" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe></div>
     {%- elif p.video %}
     <div class="embed{% if p.videoTall %} embed--tall{% endif %}"><video src="{{ p.video | url }}" {% if p.videoPoster or p.cover %}poster="{{ (p.videoPoster or p.cover) | url }}"{% endif %} controls playsinline preload="metadata" title="{{ p.title }} film"></video></div>
+    {%- elif p.heroFull and p.cover %}{% set hs = p.cover | imgSize %}
+    <div class="frame frame--full" style="--a:{{ p.tone[0] }};--b:{{ p.tone[1] }};--ar:{{ (hs.w / hs.h) | round(4) }}"><img class="frame__media" src="{{ p.cover | url }}" alt="{{ p.coverAlt or p.title }}" width="{{ hs.w }}" height="{{ hs.h }}" decoding="async"></div>
     {%- else %}
     {% set extra = "frame--wide" %}{% set label = "Full film (Vimeo)" if p.film else "Hero photo" %}{% set wantLoop = true %}{% include "partials/frame.njk" %}{% set wantLoop = false %}
     {%- endif %}
@@ -54,7 +56,7 @@ eleventyComputed:
     </section>
     {%- endif %}
     {%- if p.gallery.length %}
-    <div class="gallery{% if p.gallery.length > 6 %} gallery--dense{% endif %}">
+    <div class="gallery{% if p.galleryLarge %} gallery--large{% elif p.gallery.length > 6 %} gallery--dense{% endif %}">
         {%- for g in p.gallery %}{% set sz = g.src | imgSize %}
         <figure class="gallery__item" style="--ar:{{ (sz.w / sz.h) | round(4) }}"><img src="{{ g.src | url }}" alt="{{ g.alt }}" width="{{ sz.w }}" height="{{ sz.h }}" loading="lazy" decoding="async"></figure>
         {%- endfor %}
