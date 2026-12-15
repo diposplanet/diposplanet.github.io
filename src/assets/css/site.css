@@ -97,12 +97,20 @@ a { color: inherit; }
 /* ---------- Reel (scroll-driven strip) ---------- */
 .reel { border-bottom: 1px solid var(--line); }
 .reel__sticky { display: flex; flex-direction: column; gap: 18px; overflow: hidden; padding-block: 24px 64px; }
-.reel__label { margin: 0 auto; width: 100%; font-size: 13px; font-weight: 650; color: var(--dim); }
-.reel__track { display: flex; gap: 12px; padding-inline: var(--gut); width: max-content; will-change: transform; }
-.reel__cell { width: clamp(240px, 72vw, 460px); flex: none; text-decoration: none; }
+.reel__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 auto; width: 100%; }
+.reel__label { margin: 0; font-size: 13px; font-weight: 650; color: var(--dim); }
+.reel__hint { margin-left: 8px; font-weight: 500; opacity: .8; }
+.reel__nav { display: flex; gap: 8px; }
+.reel__btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); display: grid; place-items: center; cursor: pointer; transition: opacity .2s, transform .2s; }
+.reel__btn:hover { transform: scale(1.06); }
+.reel__btn:disabled { opacity: .3; cursor: default; transform: none; }
+.reel__track { --edge: max(var(--gut), calc((100vw - 1120px) / 2 + var(--gut))); display: flex; gap: 12px; padding-inline: var(--edge); scroll-padding-inline: var(--edge); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.reel__track::-webkit-scrollbar { display: none; }
+.reel__cell { width: clamp(240px, 72vw, 460px); flex: none; text-decoration: none; scroll-snap-align: start; }
 .reel__cell .frame { aspect-ratio: 4 / 5; }
 @media (min-width: 720px) { .reel__cell .frame { aspect-ratio: 3 / 2; } }
-.reel__cell:nth-child(even) { translate: 0 28px; }
+@media (hover: none) { .reel__nav { display: none; } }
+@media (hover: hover) { .reel__hint { display: none; } }
 
 /* ---------- Work ---------- */
 .work__top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 18px; margin-bottom: 12px; }
@@ -208,8 +216,6 @@ a { color: inherit; }
   *, *::before, *::after { transition-duration: .01s !important; scroll-behavior: auto !important; }
   .reel { height: auto; }
   .reel__sticky { position: static; height: auto; padding-block: 48px; }
-  .reel__track { overflow-x: auto; width: auto; scroll-snap-type: x mandatory; }
-  .reel__cell { scroll-snap-align: start; }
 }
 @media (prefers-reduced-transparency: reduce) { .nav { background: var(--card); backdrop-filter: none; } }
 

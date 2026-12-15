@@ -115,22 +115,21 @@
     });
   }
 
-  /* ---------- Reel: the strip slides sideways as you scroll past ---------- */
+  /* ---------- Reel: swipe row with arrow buttons (no scroll-linked motion) ---------- */
   const reel = document.querySelector("[data-reel]");
   const track = reel && reel.querySelector("[data-reel-track]");
-  if (reel && track && !reduce) {
-    let ticking = false;
-    const update = () => {
-      ticking = false;
-      const r = reel.getBoundingClientRect();
-      const p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));
-      const max = Math.max(0, track.scrollWidth - innerWidth);
-      track.style.transform = `translate3d(${-p * max}px,0,0)`;
+  if (reel && track) {
+    const prev = reel.querySelector("[data-reel-prev]"), next = reel.querySelector("[data-reel-next]");
+    const step = () => { const c = track.querySelector(".reel__cell"); return c ? c.getBoundingClientRect().width + 12 : 300; };
+    const sync = () => {
+      if (prev) prev.disabled = track.scrollLeft < 4;
+      if (next) next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4;
     };
-    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
-    addEventListener("scroll", onScroll, { passive: true });
-    addEventListener("resize", onScroll);
-    update();
+    if (prev) prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: reduce ? "auto" : "smooth" }));
+    if (next) next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: reduce ? "auto" : "smooth" }));
+    track.addEventListener("scroll", sync, { passive: true });
+    addEventListener("resize", sync);
+    sync();
   }
 
   /* ---------- Work filter: Film / Photo / Production ---------- */

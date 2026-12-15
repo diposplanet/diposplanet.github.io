@@ -58,11 +58,17 @@ bodyClass: home
   </div>
 </section>
 
-{# ---------- Reel: frames that move as you scroll ---------- #}
+{# ---------- Reel: a swipeable row of frames (scrolling down passes straight by) ---------- #}
 <section class="reel" data-reel aria-label="A strip of frames from recent work">
   <div class="reel__sticky">
-    <p class="reel__label wrap">Recent frames</p>
-    <div class="reel__track" data-reel-track>
+    <div class="reel__head wrap">
+      <p class="reel__label">Recent frames <span class="reel__hint">Swipe <span aria-hidden="true">→</span></span></p>
+      <div class="reel__nav">
+        <button class="reel__btn" type="button" data-reel-prev aria-label="Previous frames"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="reel__btn" type="button" data-reel-next aria-label="Next frames"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+    <div class="reel__track" data-reel-track tabindex="0">
       {%- for p in projects | shown %}{% if loop.index0 % 2 == 0 %}
       <a class="reel__cell" href="{{ ('/work/' + p.slug + '/') | url }}">
         {% set extra = "" %}{% set label = p.title %}{% include "partials/frame.njk" %}
