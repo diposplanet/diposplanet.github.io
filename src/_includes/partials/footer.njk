@@ -11,3 +11,11 @@
   </div>
 </footer>
 <a class="fab" href="{{ '/#contact' | url }}" aria-label="Contact Dipo">{% include "partials/icon-mail.njk" %}</a>
+
+<dialog class="modal" data-contact-modal aria-labelledby="modal-title">
+  <div class="modal__head">
+    <div><h2 id="modal-title">Contact</h2><p>Fill out the form below, or email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p></div>
+    <button class="modal__x" type="button" data-close aria-label="Close">×</button>
+  </div>
+  {% include "partials/inquiry.njk" %}
+</dialog>

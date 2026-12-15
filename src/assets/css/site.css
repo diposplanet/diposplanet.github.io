@@ -247,3 +247,37 @@ a { color: inherit; }
 .bts__item img, .bts__item video { display: block; width: 100%; height: auto; }
 .bts__item figcaption { position: absolute; inset: auto 0 0 0; padding: 28px 14px 12px; font-size: .85rem; color: #f3efe8; background: linear-gradient(transparent, rgb(0 0 0 / .6)); }
 .nav__mark { width: 26px; height: 26px; flex: none; display: block; }
+
+/* ---------- Worked with: slow marquee of real clients ---------- */
+.trust { display: flex; align-items: center; gap: 22px; margin-top: 56px; }
+.trust__label { flex: none; margin: 0; font-size: 14px; color: var(--mute); }
+.trust__label b { color: var(--ink); font-weight: 650; }
+.trust__track { overflow: hidden; flex: 1; -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.trust__row { display: flex; width: max-content; gap: 44px; animation: trust 38s linear infinite; }
+.trust__row span { font-size: 19px; font-weight: 700; letter-spacing: -.02em; color: var(--dim); white-space: nowrap; }
+@keyframes trust { to { transform: translateX(calc(-50% - 22px)); } }
+@media (prefers-reduced-motion: reduce) { .trust__row { animation: none; flex-wrap: wrap; width: auto; } }
+@media (max-width: 640px) { .trust { flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 40px; } .trust__track { width: 100%; } }
+
+/* ---------- Cards: "View project" cue ---------- */
+.card__go { position: absolute; right: 14px; bottom: 13px; font-size: 12px; font-weight: 600; opacity: .85; }
+@media (hover: hover) { .card__go { opacity: 0; transform: translateY(4px); transition: opacity .3s, transform .3s var(--ease); } .card:hover .card__go { opacity: 1; transform: none; } }
+@media (max-width: 520px) { .card__go { display: none; } }
+
+/* ---------- Project page: scope chips ---------- */
+.scope { margin: 0 0 18px; }
+.scope small { display: block; font-size: 12px; color: var(--mute); margin-bottom: 8px; }
+.scope ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+.scope li { font-size: 12px; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+
+/* ---------- Contact modal ---------- */
+.modal { box-sizing: border-box; margin: auto; width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 22px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg); color: var(--ink); box-shadow: 0 30px 80px rgba(0, 0, 0, .25); }
+.modal::backdrop { background: rgba(20, 16, 12, .35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.modal[open] { animation: modal-in .35s var(--ease); }
+@keyframes modal-in { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+.modal__head { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.modal__head h2 { margin: 0 0 4px; font-size: 26px; letter-spacing: -.025em; }
+.modal__head p { margin: 0; font-size: 14px; color: var(--mute); }
+.modal__head a { color: inherit; }
+.modal__x { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 22px; line-height: 1; cursor: pointer; }
+.modal .form { padding: 0; border: 0; background: none; }

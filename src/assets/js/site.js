@@ -285,3 +285,17 @@ document.querySelector(".nav__brand")?.addEventListener("click", (e) => {
     } catch (_) {}
   });
 })();
+
+/* Contact: open the form in a modal so you never lose your place */
+(() => {
+  const dlg = document.querySelector("[data-contact-modal]");
+  if (!dlg || typeof dlg.showModal !== "function") return;
+  document.querySelectorAll('.nav__cta, .fab, a[href$="#contact"].btn').forEach(a => a.addEventListener("click", e => {
+    if (e.metaKey || e.ctrlKey) return;
+    e.preventDefault();
+    dlg.showModal();
+    setTimeout(() => dlg.querySelector("input")?.focus(), 50);
+  }));
+  dlg.querySelector("[data-close]").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+})();

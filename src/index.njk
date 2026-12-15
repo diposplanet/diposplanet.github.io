@@ -27,6 +27,12 @@ bodyClass: home
       <p class="stack__hint">Drag to flick through</p>
     </div>
   </div>
+  <div class="wrap trust" aria-label="Worked with">
+    <p class="trust__label">Worked <b>with</b></p>
+    <div class="trust__track"><div class="trust__row">
+      {%- for i in range(0, 2) %}{% for c in site.workedWith %}<span{% if i == 1 %} aria-hidden="true"{% endif %}>{{ c }}</span>{% endfor %}{% endfor %}
+    </div></div>
+  </div>
 </header>
 
 {# ---------- Showreel: grows to full width as it scrolls in ---------- #}
@@ -88,7 +94,7 @@ bodyClass: home
         <a class="card" href="{{ ('/work/' + p.slug + '/') | url }}" data-scope="{{ p.scope | join(' ') }}">
           {% set extra = "card__frame" %}{% set label = ("Loop" if p.film else "Photo") + " placeholder" %}{% set wantLoop = true %}{% include "partials/frame.njk" %}{% set wantLoop = false %}
           <span class="chip">{{ p.scope | scopeLabel }}</span>
-          <span class="card__cap"><b>{{ p.title }}</b>{% if p.credit %}<small>{{ p.credit }}</small>{% endif %}</span>
+          <span class="card__cap"><b>{{ p.title }}</b>{% if p.credit %}<small>{{ p.credit }}</small>{% endif %}<span class="card__go" aria-hidden="true">↗ View project</span></span>
         </a>
         {%- endfor %}
       </div>

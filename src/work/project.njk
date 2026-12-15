@@ -19,13 +19,12 @@ eleventyComputed:
 <article class="band proj">
   <div class="wrap">
     <a class="back" href="{{ '/#work' | url }}">← All work</a>
-    <p class="chip chip--solid">{{ p.scope | scopeLabel }}</p>
     <h1 class="h1 proj__title">{{ p.title }}</h1>
     <dl class="meta">
       {% if p.client %}<div><dt>Client</dt><dd>{{ p.client }}</dd></div>{% endif %}
       <div><dt>Section</dt><dd>{{ sec.title }}</dd></div>
-      <div><dt>Scope</dt><dd>{{ p.scope | scopeLabel }}</dd></div>
     </dl>
+    <div class="scope"><small>Scope of work</small><ul>{% for x in p.scope %}<li>{{ {film:"Videography",photo:"Photography",production:"Production"}[x] }}</li>{% endfor %}</ul></div>
     {% if p.summary %}<p class="lede">{{ p.summary }}</p>{% endif %}
 
     {%- if p.vimeo %}
