@@ -43,6 +43,16 @@ eleventyComputed:
     </figure>
     {%- endfor %}
 
+    {%- if p.postcards and p.postcards.length %}
+    <section class="postcards" aria-label="Postcards">
+      <h2 class="postcards__title">Postcards <small>Tap one for sound</small></h2>
+      <div class="postcards__grid">
+        {%- for c in p.postcards %}
+        <figure class="postcard"><video src="{{ c.src | url }}" poster="{{ c.poster | url }}" muted loop playsinline preload="none" data-autoplay data-postcard aria-label="{{ c.alt }}"></video><span class="postcard__snd" aria-hidden="true"></span></figure>
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
     {%- if p.gallery.length %}
     <div class="gallery{% if p.gallery.length > 6 %} gallery--dense{% endif %}">
         {%- for g in p.gallery %}{% set sz = g.src | imgSize %}

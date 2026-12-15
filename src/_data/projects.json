@@ -706,7 +706,89 @@
         "href": "https://www.instagram.com/p/DZighKYlh-A/"
       }
     ],
-    "video": "/assets/media/set-aprt-2026/film.mp4"
+    "video": "/assets/media/set-aprt-2026/film.mp4",
+    "postcards": [
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-01.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-01.jpg",
+        "alt": "Camp Postcards title over a forest road"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-02.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-02.jpg",
+        "alt": "Campers singing on the bus"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-03.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-03.jpg",
+        "alt": "Campers walking along the cabin porch"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-04.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-04.jpg",
+        "alt": "A campfire at night"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-05.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-05.jpg",
+        "alt": "Friends taking a selfie on the road"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-06.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-06.jpg",
+        "alt": "Campers gathered under string lights at night"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-07.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-07.jpg",
+        "alt": "Camp Postcards Day 2 title over a canoe on the lake"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-08.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-08.jpg",
+        "alt": "A long candlelit dinner table in the dining hall"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-09.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-09.jpg",
+        "alt": "Three friends posing on the grass"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-10.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-10.jpg",
+        "alt": "Friends laughing by the lake"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-11.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-11.jpg",
+        "alt": "Three friends walking arm in arm"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-12.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-12.jpg",
+        "alt": "Campers on the grass holding glow sticks"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-13.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-13.jpg",
+        "alt": "Two campers laughing on the grass"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-14.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-14.jpg",
+        "alt": "A group photo outside a red cabin"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-15.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-15.jpg",
+        "alt": "A camper smiling by candlelight"
+      },
+      {
+        "src": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-16.mp4",
+        "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-16.jpg",
+        "alt": "The whole camp standing in the lake"
+      }
+    ]
   },
   {
     "slug": "y2k-bbq-heart-city",

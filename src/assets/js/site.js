@@ -299,3 +299,10 @@ document.querySelector(".nav__brand")?.addEventListener("click", (e) => {
   dlg.querySelector("[data-close]").addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 })();
+
+/* Postcards: tap one to hear it (only one plays sound at a time) */
+document.querySelectorAll("[data-postcard]").forEach(v => v.parentElement.addEventListener("click", () => {
+  const on = v.muted;
+  document.querySelectorAll("[data-postcard]").forEach(o => { o.muted = true; o.parentElement.classList.remove("is-on"); });
+  if (on) { v.muted = false; v.currentTime = 0; v.play().catch(() => {}); v.parentElement.classList.add("is-on"); }
+}));
