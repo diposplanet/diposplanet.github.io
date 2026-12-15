@@ -123,8 +123,7 @@
     const update = () => {
       ticking = false;
       const r = reel.getBoundingClientRect();
-      const travel = r.height - innerHeight;
-      const p = Math.min(1, Math.max(0, -r.top / Math.max(1, travel)));
+      const p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));
       const max = Math.max(0, track.scrollWidth - innerWidth);
       track.style.transform = `translate3d(${-p * max}px,0,0)`;
     };

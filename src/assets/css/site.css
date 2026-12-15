@@ -95,13 +95,13 @@ a { color: inherit; }
 .stack__hint { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; text-align: center; font-size: 12px; color: var(--dim); }
 
 /* ---------- Reel (scroll-driven strip) ---------- */
-.reel { height: 200vh; border-bottom: 1px solid var(--line); }
-.reel__sticky { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: 18px; overflow: hidden; }
+.reel { border-bottom: 1px solid var(--line); }
+.reel__sticky { display: flex; flex-direction: column; gap: 18px; overflow: hidden; padding-block: 24px 64px; }
 .reel__label { margin: 0 auto; width: 100%; font-size: 13px; font-weight: 650; color: var(--dim); }
 .reel__track { display: flex; gap: 12px; padding-inline: var(--gut); width: max-content; will-change: transform; }
 .reel__cell { width: clamp(240px, 72vw, 460px); flex: none; text-decoration: none; }
 .reel__cell .frame { aspect-ratio: 4 / 5; }
-@media (min-width: 720px) { .reel { height: 240vh; } .reel__cell .frame { aspect-ratio: 3 / 2; } }
+@media (min-width: 720px) { .reel__cell .frame { aspect-ratio: 3 / 2; } }
 .reel__cell:nth-child(even) { translate: 0 28px; }
 
 /* ---------- Work ---------- */
@@ -217,7 +217,7 @@ a { color: inherit; }
 .links { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* ---------- Showreel ---------- */
-.showreel { padding-block: 8px clamp(40px, 7vw, 96px); }
+.showreel { padding-block: 8px clamp(16px, 3vw, 40px); }
 .showreel__frame { --p: 0; position: relative; aspect-ratio: 16 / 9; border-radius: calc(28px - var(--p) * 10px); overflow: hidden; background: #15110d; color: #f3ece2; transform: scale(calc(.9 + var(--p) * .1)); transform-origin: 50% 0; box-shadow: 0 30px 80px rgba(30, 20, 10, calc(.12 + var(--p) * .12)); }
 .showreel__media, .showreel__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
 .showreel__ph { position: absolute; inset: 0; display: grid; grid-template-columns: 1.2fr 1fr 1.4fr; gap: 3px; }
