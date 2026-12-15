@@ -32,6 +32,7 @@ function imageSize(src) {
 export default function (config) {
   config.addFilter("imgSize", (src) => imageSize(src));
   config.addPassthroughCopy({ "src/assets": "assets" });
+  config.addPassthroughCopy({ "src/googlebd5b91f4a0bb15e0.html": "googlebd5b91f4a0bb15e0.html" });
 
   // Projects in one place, grouped by section, in the order of src/_data/projects.json.
   // Projects with real media first, placeholders last (stable order otherwise).
