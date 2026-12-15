@@ -88,7 +88,7 @@ bodyClass: home
         <a class="card" href="{{ ('/work/' + p.slug + '/') | url }}" data-scope="{{ p.scope | join(' ') }}">
           {% set extra = "card__frame" %}{% set label = ("Loop" if p.film else "Photo") + " placeholder" %}{% set wantLoop = true %}{% include "partials/frame.njk" %}{% set wantLoop = false %}
           <span class="chip">{{ p.scope | scopeLabel }}</span>
-          <span class="card__cap"><b>{{ p.title }}</b><small>{{ p.year }}{% if p.credit %} · {{ p.credit }}{% endif %}</small></span>
+          <span class="card__cap"><b>{{ p.title }}</b>{% if p.credit %}<small>{{ p.credit }}</small>{% endif %}</span>
         </a>
         {%- endfor %}
       </div>

@@ -8,7 +8,7 @@ pagination:
 permalink: "/work/{{ p.slug }}/"
 eleventyComputed:
   title: "{{ p.title }}"
-  description: "{{ p.summary or (p.title + ' (' + p.year + '): ' + (p.scope | scopeLabel) + ' by Dipo, Dipo\\'s Planet, Ottawa.') }}"
+  description: "{{ p.summary or (p.title + ': ' + (p.scope | scopeLabel) + ' by Dipo, Dipo\\'s Planet, Ottawa.') }}"
   ogImage: "{{ p.cover }}"
 ---
 {%- set i = pagination.pageNumber %}
@@ -23,7 +23,6 @@ eleventyComputed:
     <h1 class="h1 proj__title">{{ p.title }}</h1>
     <dl class="meta">
       <div><dt>Client</dt><dd>{{ p.client or "To confirm" }}</dd></div>
-      <div><dt>Year</dt><dd>{{ p.year }}</dd></div>
       <div><dt>Section</dt><dd>{{ sec.title }}</dd></div>
       <div><dt>Scope</dt><dd>{{ p.scope | scopeLabel }}</dd></div>
     </dl>

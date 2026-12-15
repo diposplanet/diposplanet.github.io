@@ -252,3 +252,36 @@ document.querySelector(".nav__brand")?.addEventListener("click", (e) => {
   window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   history.replaceState(null, "", location.pathname + location.search);
 });
+
+/* Coming back from a project: land exactly where you were (same filter, same scroll) */
+(() => {
+  const KEY = "dp:home";
+  const grid = document.querySelector("[data-filter]");
+  if (grid) {
+    const save = () => {
+      const f = grid.querySelector('button[aria-pressed="true"]');
+      sessionStorage.setItem(KEY, JSON.stringify({ y: scrollY, f: f ? f.dataset.f : "all" }));
+    };
+    document.addEventListener("click", e => { if (e.target.closest(".card a, a.card")) save(); }, true);
+    addEventListener("pagehide", save);
+    const nav = performance.getEntriesByType("navigation")[0];
+    const back = sessionStorage.getItem("dp:back") === "1" || (nav && nav.type === "back_forward");
+    sessionStorage.removeItem("dp:back");
+    const st = JSON.parse(sessionStorage.getItem(KEY) || "null");
+    if (back && st) {
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      const btn = grid.querySelector(`button[data-f="${st.f}"]`);
+      if (btn && btn.getAttribute("aria-pressed") !== "true") btn.click();
+      const go = () => scrollTo({ top: st.y, behavior: "auto" });
+      go(); requestAnimationFrame(go); addEventListener("load", go, { once: true });
+    }
+  }
+  /* "All work" link on a project page: go back if we came from the home page */
+  document.querySelector(".proj .back")?.addEventListener("click", e => {
+    sessionStorage.setItem("dp:back", "1");
+    try {
+      const r = document.referrer && new URL(document.referrer);
+      if (r && r.origin === location.origin && !r.pathname.includes("/work/") && history.length > 1) { e.preventDefault(); history.back(); }
+    } catch (_) {}
+  });
+})();
