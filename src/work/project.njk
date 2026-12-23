@@ -45,6 +45,36 @@ eleventyComputed:
     </figure>
     {%- endfor %}
 
+    {%- if p.case %}{% set c = p.case %}
+    <section class="case" aria-label="About this project">
+      {%- if c.idea %}
+      <div class="case__row"><h2 class="case__h">The idea</h2><p class="case__idea">{{ c.idea }}</p></div>
+      {%- endif %}
+      {%- if c.role and c.role.length %}
+      <div class="case__row"><h2 class="case__h">My role</h2><ul class="case__role">{% for r in c.role %}<li>{{ r }}</li>{% endfor %}</ul></div>
+      {%- endif %}
+      {%- if c.how and c.how.length %}
+      <details class="case__more">
+        <summary><span class="case__h">How it was made</span></summary>
+        <ul class="case__how">{% for x in c.how %}<li>{{ x }}</li>{% endfor %}</ul>
+      </details>
+      {%- endif %}
+      {%- if c.credits and c.credits.length %}
+      <details class="case__more">
+        <summary><span class="case__h">Credits</span></summary>
+        <dl class="case__credits">{% for x in c.credits %}<div><dt>{{ x.role }}</dt><dd>{{ x.name }}</dd></div>{% endfor %}</dl>
+      </details>
+      {%- endif %}
+      {%- if build.preview and c.ask and c.ask.length %}
+      <aside class="case__ask">
+        <strong>For Dipo to fill in</strong>
+        <small>Only in this preview. These questions never show on the live site.</small>
+        <ol>{% for q in c.ask %}<li>{{ q }}</li>{% endfor %}</ol>
+      </aside>
+      {%- endif %}
+    </section>
+    {%- endif %}
+
     {%- if p.postcards and p.postcards.length %}
     <section class="postcards" aria-label="Postcards">
       <h2 class="postcards__title">Postcards <small>Tap one for sound</small></h2>
