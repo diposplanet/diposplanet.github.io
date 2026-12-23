@@ -43,7 +43,19 @@
     ],
     "links": [],
     "video": "/assets/media/dear-esther/film.mp4",
-    "videoPoster": "/assets/media/dear-esther/dear-esther-dipos-planet-cover.jpg"
+    "videoPoster": "/assets/media/dear-esther/dear-esther-dipos-planet-cover.jpg",
+    "case": {
+      "how": [
+        "Filmed against a deep purple backdrop, with old letters and keepsakes as the thread through the story.",
+        "Played for Esther on the morning of the wedding, while she got ready with her bridesmaids."
+      ],
+      "ask": [
+        "What was your role: idea, filming, edit, or all of it?",
+        "Whose idea was the video letter, David’s or yours?",
+        "How did Esther react? Is there a line from David or Esther we can quote?",
+        "Did you also film the wedding day itself? If so, should the page say so?"
+      ]
+    }
   },
   {
     "slug": "ninas-announcement",
@@ -108,7 +120,24 @@
     ],
     "links": [],
     "video": "/assets/media/ninas-announcement/film.mp4",
-    "youtube": null
+    "youtube": null,
+    "case": {
+      "how": [
+        "A styled set built around a rotary phone, with the couple telling their story as if on a call.",
+        "Studio portraits in red and white jerseys, cut in with the announcement."
+      ],
+      "credits": [
+        {
+          "role": "With",
+          "name": "7Studios and Olu Vision Media"
+        }
+      ],
+      "ask": [
+        "What was your role on the day: camera, directing, edit?",
+        "Who did what between you, 7Studios and Olu Vision Media?",
+        "Where did the film come out (Nina and Ebenezer’s pages?) and any results to share?"
+      ]
+    }
   },
   {
     "slug": "minto-apartments",
@@ -205,7 +234,28 @@
     "links": [],
     "video": "/assets/media/minto-apartments/film.mp4",
     "videoTall": true,
-    "videoPoster": "/assets/media/minto-apartments/minto-apartments-dipos-planet-poster.jpg"
+    "videoPoster": "/assets/media/minto-apartments/minto-apartments-dipos-planet-poster.jpg",
+    "case": {
+      "how": [
+        "The dogs are the stars: at home, in the elevator, at the pet store and out in the park.",
+        "Stills were taken on the same shoot, including one from behind the scenes."
+      ],
+      "credits": [
+        {
+          "role": "Client",
+          "name": "Minto Apartments"
+        },
+        {
+          "role": "With",
+          "name": "Pano Media"
+        }
+      ],
+      "ask": [
+        "What was your part with Pano Media: the film, the photos, or both? Camera, directing, edit?",
+        "What did Minto ask for?",
+        "Any results to share, or a line from Pano Media or Minto?"
+      ]
+    }
   },
   {
     "slug": "fit-fest-25",
@@ -640,7 +690,52 @@
       }
     ],
     "links": [],
-    "video": "/assets/media/gospel-skate-26/film.mp4"
+    "video": "/assets/media/gospel-skate-26/film.mp4",
+    "case": {
+      "idea": "A promo for SET APRT’s third Gospel Skate night. Friends at a Christmas party, a box marked GOSPEL SKATE at the door, and everyone guessing what’s inside before the roller skates come out.",
+      "role": [
+        "Filming",
+        "Edit",
+        "Colour grade",
+        "Sound design",
+        "Titles and captions"
+      ],
+      "how": [
+        "Two cameras on the day. The script was our guide, and some of the best lines came from the cast on set.",
+        "One shot was filmed from inside the box, looking up as the flaps open. It became the hook that opens the ad.",
+        "The edit went through ten versions. Each pass took cuts out, until every cut had a reason: slow push-ins, more of the card game, and the camera always going back inside the box.",
+        "Warm, golden skin and clean, true whites. No grain, no noise.",
+        "The song is “Elohim” by Sondae, licensed for the ad. It stays muffled under the conversation and opens up the moment the skates come out, with a chest-opening sound on the reveal.",
+        "Titles in the lettering of SET APRT’s own campaign, and bold all-caps captions for Instagram. Delivered in 4K."
+      ],
+      "credits": [
+        {
+          "role": "For",
+          "name": "SET APRT"
+        },
+        {
+          "role": "Written by",
+          "name": "Jessica and Marie"
+        },
+        {
+          "role": "Cast",
+          "name": "Jahelle, Dashel, Gorcky and Benny"
+        },
+        {
+          "role": "Second camera",
+          "name": "Carla"
+        },
+        {
+          "role": "Music",
+          "name": "“Elohim” by Sondae"
+        }
+      ],
+      "ask": [
+        "Did you direct it, or share directing with someone? Right now it says filming, edit, grade, sound and titles.",
+        "OK to name the writers, cast and Carla (first names only, as above)?",
+        "Any results to share? Views, shares, a full room on the night, or a line from SET APRT."
+      ]
+    }
   },
   {
     "slug": "set-aprt-camp-2026",
@@ -804,7 +899,30 @@
         "poster": "/assets/media/set-aprt-2026/set-aprt-2026-postcard-16.jpg",
         "alt": "The whole camp standing in the lake"
       }
-    ]
+    ],
+    "case": {
+      "role": [
+        "Photography",
+        "Film",
+        "Edit"
+      ],
+      "how": [
+        "Two days at camp, filmed and photographed.",
+        "Instead of one long recap, each day became a set of postcards: short clips, each one a single moment. Sixteen of them are below. Tap one for sound.",
+        "The Day 1 postcards went up on Instagram as a collab with SET APRT."
+      ],
+      "credits": [
+        {
+          "role": "For",
+          "name": "SET APRT"
+        }
+      ],
+      "ask": [
+        "Where was the camp, and roughly how many people came?",
+        "What did SET APRT ask for? Was the postcard idea yours?",
+        "Any results to share, like views on the collab post or a line from SET APRT?"
+      ]
+    }
   },
   {
     "slug": "y2k-bbq-heart-city",
@@ -965,7 +1083,31 @@
       }
     ],
     "links": [],
-    "video": "/assets/media/summer-fest-ad/film.mp4"
+    "video": "/assets/media/summer-fest-ad/film.mp4",
+    "case": {
+      "how": [
+        "Two athletes, one on a football pitch and one on a running track, carry the energy of the festival.",
+        "Voiceover by Nifemi.",
+        "A shorter teaser was cut alongside the main ad."
+      ],
+      "credits": [
+        {
+          "role": "For",
+          "name": "My Father’s House"
+        },
+        {
+          "role": "Voiceover",
+          "name": "Nifemi"
+        }
+      ],
+      "ask": [
+        "What was your role: idea, directing, filming, edit? I don’t have it written down anywhere.",
+        "What was the brief, and who wrote the voiceover script?",
+        "OK to name the two athletes? What are their names?",
+        "Where was it filmed?",
+        "Any results, like turnout at Summer Fest or views on the ad?"
+      ]
+    }
   },
   {
     "slug": "impact-26",
